@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Calculus (9/9)
 
-**116** solved · 109 problems · 3 labs · 4 math
+**117** solved · 109 problems · 4 labs · 4 math
 
 ![Coverage](./coverage.svg)
 
@@ -129,6 +129,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-02-22 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
+| [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-11-30 | [solution](labs/0018-train-a-linear-regression-model) |
 | [PyTorch: Implement Your Own Gradient Descent Training Step](https://www.deep-ml.com/labs/12) | medium | 2026-02-21 | [solution](labs/0012-pytorch-implement-your-own-gradient-descent-training-step) |
 | [MNIST: Classification Loss (with Gradient)](https://www.deep-ml.com/labs/4) | hard | 2026-02-21 | [solution](labs/0004-mnist-classification-loss-with-gradient) |
 
