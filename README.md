@@ -2,9 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**Completed:** Calculus (9/9)
-
-**117** solved · 109 problems · 4 labs · 4 math
+**118** solved · 109 problems · 4 labs · 5 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -140,6 +138,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-11-30 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-11-26 | [solution](math/0018-descriptive-statistics) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-11-30 | [solution](math/0005-gradient-descent-updates) |
+| [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-04 | [solution](math/0030-ml-workflow-basics) |
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-11-30 | [solution](math/0034-least-squares-and-the-normal-equations) |
 
 ---
