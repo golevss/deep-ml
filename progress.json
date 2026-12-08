@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:11:45.352Z",
+  "generated_at": "2026-12-08T20:28:47.525Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -1524,6 +1524,19 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-12-04T08:11:45.833Z",
       "last_pushed_at": "2026-12-04T08:11:45.833Z"
+    },
+    "intuition:yes-or-no": {
+      "kind": "intuition",
+      "id": "yes-or-no",
+      "title": "Yes or no chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/yes-or-no",
+      "path": "intuition/yes-or-no-yes-or-no-chances",
+      "first_solved_at": "2026-12-08T20:28:46.676Z",
+      "last_pushed_at": "2026-12-08T20:28:46.676Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
