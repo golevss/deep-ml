@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**125** solved · 110 problems · 4 labs · 8 math · 3 intuition
+**126** solved · 110 problems · 4 labs · 8 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -149,6 +149,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-23 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-23 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-23 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
